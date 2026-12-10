@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="dark" />
     <meta name="description" content="Anatomie Rubedo — esperienze di trasformazione umana. Laboratori in presenza di crescita personale: corpo, counseling, teatro. Tutti i link del progetto di Elena Forlino." />
     <link rel="icon" href="data:," />
     <title>Anatomie Rubedo — Link</title>
@@ -12,18 +12,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
     <style>
       :root {
-        --paper: #ffffff;
-        --ink: #16130f;
-        --ink-soft: #4c463f;
-        --red: #9e1420;
-        --red-deep: #7c0f18;
+        --paper: #14100d;
+        --ink: #f3efe8;
+        --ink-soft: #cfc7bb;
+        --red: #e5383b;
+        --red-deep: #c81e2b;
         --gold: #f2c200;
-        --line: #e7e1d8;
-        --card: #faf8f4;
+        --line: #3a332c;
+        --card: #1e1a16;
         --bottom-padding: 0px;
       }
       * { box-sizing: border-box; }
-      html { -webkit-text-size-adjust: 100%; color-scheme: light dark; }
+      html { -webkit-text-size-adjust: 100%; color-scheme: dark; }
       @media (prefers-color-scheme: dark) {
         :root {
           --paper: #14100d;
@@ -135,13 +135,13 @@
       }
       .link-card:hover, .link-card:focus-visible {
         border-color: var(--red);
-        background: #fdf6f3;
+        background: #2a241f;
       }
       .link-card:active { transform: scale(0.99); }
       .link-card:focus-visible { outline: 3px solid rgba(158, 20, 32, 0.35); outline-offset: 2px; }
       .link-card.primary {
-        background: var(--ink);
-        border-color: var(--ink);
+        background: var(--red-deep);
+        border-color: var(--red-deep);
         color: #fff;
       }
       .link-card.primary:hover, .link-card.primary:focus-visible {
@@ -293,7 +293,7 @@
         border-radius: 50%;
         flex: none;
       }
-      .swatch.black { background: #16130f; }
+      .swatch.black { background: #16130f; border: 1.5px solid #f3efe8; }
       .swatch.gold { background: var(--gold); }
       .swatch.red { background: var(--red); }
       .pillar .method {
@@ -348,7 +348,7 @@
         border-radius: 50%;
         margin: 0 auto 10px;
       }
-      .pdot.nigredo { background: #16130f; }
+      .pdot.nigredo { background: #16130f; border: 1.5px solid #f3efe8; }
       .pdot.albedo { background: #ffffff; border: 1.5px solid #cfc8bc; }
       .pdot.citrinitas { background: var(--gold); }
       .pdot.rubedo { background: var(--red); }
